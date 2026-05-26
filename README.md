@@ -1,0 +1,1 @@
+Bawat bata mahalaga
